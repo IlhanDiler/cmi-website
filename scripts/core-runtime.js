@@ -1,4 +1,4 @@
-const supportedSiteLanguages = new Set(['de', 'en', 'fr', 'ln', 'it', 'tr', 'uk']);
+const supportedSiteLanguages = new Set(['de', 'en', 'fr', 'ln', 'it', 'tr', 'uk', 'zh']);
 const supportedSiteThemes = new Set(['light', 'dark']);
 const siteThemeStorageKey = 'siteTheme';
 const siteThemeMetaColors = {
@@ -214,7 +214,8 @@ function getThemeToggleLabel(theme, lang) {
             ln: 'Kobongola na mode ya molili',
             it: 'Passa al tema scuro',
             tr: 'Koyu temaya geç',
-            uk: 'Перемкнути на темну тему'
+            uk: 'Перемкнути на темну тему',
+            zh: '切换到深色模式'
         },
         dark: {
             de: 'Zum hellen Design wechseln',
@@ -223,7 +224,8 @@ function getThemeToggleLabel(theme, lang) {
             ln: 'Kobongola na mode ya polele',
             it: 'Passa al tema chiaro',
             tr: 'Açık temaya geç',
-            uk: 'Перемкнути на світлу тему'
+            uk: 'Перемкнути на світлу тему',
+            zh: '切换到浅色模式'
         }
     };
 

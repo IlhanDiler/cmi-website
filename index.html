@@ -37,7 +37,7 @@
     <link rel="shortcut icon" href="files/logo_cmi1 - weiß.svg" type="image/svg+xml" media="(prefers-color-scheme: dark)">
     <link rel="icon" href="files/logo_cmi1 - weiß.svg" type="image/svg+xml">
     <!--Stylesheets-->
-    <link rel="stylesheet" href="style.css?v=20260818-responsive-polish-1">
+    <link rel="stylesheet" href="style.css?v=20261114-zh-lang-1">
     <script>
       (function() {
         try {
@@ -62,6 +62,7 @@
       <span data-lang="it" hidden aria-hidden="true">Vai al contenuto principale</span>
       <span data-lang="tr" hidden aria-hidden="true">Ana içeriğe geç</span>
       <span data-lang="uk" hidden aria-hidden="true">Перейти до основного вмісту</span>
+      <span data-lang="zh" hidden aria-hidden="true">跳转到主要内容</span>
     </a>
     <header class="navbar">
       <div class="nav-brand">
@@ -77,6 +78,7 @@
           <span class="brand-sub" data-lang="it" hidden aria-hidden="true">La musica costruisce ponti</span>
           <span class="brand-sub" data-lang="tr" hidden aria-hidden="true">Müzik köprüler kurar</span>
           <span class="brand-sub" data-lang="uk" hidden aria-hidden="true">Музика будує мости</span>
+          <span class="brand-sub" data-lang="zh" hidden aria-hidden="true">音乐架起桥梁</span>
         </span>
       </div>
       <nav class="nav-menu" aria-label="Seitennavigation">
@@ -87,6 +89,7 @@
         <a class="nav-link" href="#events" data-lang="it" hidden aria-hidden="true">Concerti</a>
         <a class="nav-link" href="#events" data-lang="tr" hidden aria-hidden="true">Konserler</a>
         <a class="nav-link" href="#events" data-lang="uk" hidden aria-hidden="true">Концерти</a>
+        <a class="nav-link" href="#events" data-lang="zh" hidden aria-hidden="true">音乐会</a>
         <a class="nav-link" href="#review" data-lang="de">Rückblick</a>
         <a class="nav-link" href="#review" data-lang="en" hidden aria-hidden="true">Review</a>
         <a class="nav-link" href="#review" data-lang="fr" hidden aria-hidden="true">Regards</a>
@@ -94,6 +97,7 @@
         <a class="nav-link" href="#review" data-lang="it" hidden aria-hidden="true">Retrospettiva</a>
         <a class="nav-link" href="#review" data-lang="tr" hidden aria-hidden="true">Geriye bakış</a>
         <a class="nav-link" href="#review" data-lang="uk" hidden aria-hidden="true">Огляд</a>
+        <a class="nav-link" href="#review" data-lang="zh" hidden aria-hidden="true">回顾</a>
         <a class="nav-link" href="#timeline-section" data-lang="de">Chronik</a>
         <a class="nav-link" href="#timeline-section" data-lang="en" hidden aria-hidden="true">History</a>
         <a class="nav-link" href="#timeline-section" data-lang="fr" hidden aria-hidden="true">Chronique</a>
@@ -101,6 +105,7 @@
         <a class="nav-link" href="#timeline-section" data-lang="it" hidden aria-hidden="true">Storia</a>
         <a class="nav-link" href="#timeline-section" data-lang="tr" hidden aria-hidden="true">Kronoloji</a>
         <a class="nav-link" href="#timeline-section" data-lang="uk" hidden aria-hidden="true">Хроніка</a>
+        <a class="nav-link" href="#timeline-section" data-lang="zh" hidden aria-hidden="true">大事记</a>
         <a class="nav-link" href="partner.html" data-lang="de">Partner</a>
         <a class="nav-link" href="partner.html" data-lang="en" hidden aria-hidden="true">Partners</a>
         <a class="nav-link" href="partner.html" data-lang="fr" hidden aria-hidden="true">Partenaires</a>
@@ -108,6 +113,7 @@
         <a class="nav-link" href="partner.html" data-lang="it" hidden aria-hidden="true">Partner</a>
         <a class="nav-link" href="partner.html" data-lang="tr" hidden aria-hidden="true">Ortaklar</a>
         <a class="nav-link" href="partner.html" data-lang="uk" hidden aria-hidden="true">Партнери</a>
+        <a class="nav-link" href="partner.html" data-lang="zh" hidden aria-hidden="true">合作伙伴</a>
         <a class="nav-link" href="#contact" data-lang="de">Kontakt</a>
         <a class="nav-link" href="#contact" data-lang="en" hidden aria-hidden="true">Contact</a>
         <a class="nav-link" href="#contact" data-lang="fr" hidden aria-hidden="true">Contact</a>
@@ -115,6 +121,7 @@
         <a class="nav-link" href="#contact" data-lang="it" hidden aria-hidden="true">Contatto</a>
         <a class="nav-link" href="#contact" data-lang="tr" hidden aria-hidden="true">İletişim</a>
         <a class="nav-link" href="#contact" data-lang="uk" hidden aria-hidden="true">Контакт</a>
+        <a class="nav-link" href="#contact" data-lang="zh" hidden aria-hidden="true">联系我们</a>
       </nav>
       <div class="site-toolbar-controls">
         <button type="button" class="mobile-menu-btn" aria-expanded="false" aria-controls="mobileMenu" aria-label="Menü öffnen">
@@ -177,6 +184,16 @@
               <rect y="7" width="21" height="7" fill="#FFD700"/>
             </svg>
           </button>
+          <button type="button" onclick="setLang('zh')" id="langZh" class="lang-switch-button" aria-label="中文">
+            <svg width="21" height="14" viewBox="0 0 30 20" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+              <rect width="30" height="20" fill="#EE1C25"/>
+              <polygon points="5.00,2.00 5.67,4.07 7.85,4.07 6.09,5.35 6.76,7.43 5.00,6.15 3.24,7.43 3.91,5.35 2.15,4.07 4.33,4.07" fill="#FFFF00"/>
+              <polygon points="10.39,1.08 10.33,1.80 11.00,2.09 10.29,2.25 10.22,2.97 9.85,2.35 9.14,2.52 9.62,1.97 9.25,1.34 9.91,1.63" fill="#FFFF00"/>
+              <polygon points="12.72,3.31 12.38,3.95 12.88,4.47 12.17,4.34 11.83,4.98 11.73,4.27 11.01,4.14 11.66,3.82 11.56,3.10 12.07,3.62" fill="#FFFF00"/>
+              <polygon points="12.94,6.66 12.37,7.11 12.62,7.79 12.01,7.38 11.44,7.83 11.64,7.13 11.04,6.72 11.76,6.70 11.97,6.00 12.21,6.68" fill="#FFFF00"/>
+              <polygon points="10.36,8.07 10.32,8.79 11.00,9.05 10.30,9.24 10.26,9.97 9.86,9.36 9.16,9.54 9.62,8.98 9.22,8.37 9.90,8.63" fill="#FFFF00"/>
+            </svg>
+          </button>
         </div>
       </div>
       <div id="mobileMenu" class="mobile-menu" hidden aria-hidden="true">
@@ -187,6 +204,7 @@
         <a class="mobile-nav-link" href="#events" data-lang="it" hidden aria-hidden="true">Concerti</a>
         <a class="mobile-nav-link" href="#events" data-lang="tr" hidden aria-hidden="true">Konserler</a>
         <a class="mobile-nav-link" href="#events" data-lang="uk" hidden aria-hidden="true">Концерти</a>
+        <a class="mobile-nav-link" href="#events" data-lang="zh" hidden aria-hidden="true">音乐会</a>
         <a class="mobile-nav-link" href="#review" data-lang="de">Rückblick</a>
         <a class="mobile-nav-link" href="#review" data-lang="en" hidden aria-hidden="true">Review</a>
         <a class="mobile-nav-link" href="#review" data-lang="fr" hidden aria-hidden="true">Regards</a>
@@ -194,6 +212,7 @@
         <a class="mobile-nav-link" href="#review" data-lang="it" hidden aria-hidden="true">Retrospettiva</a>
         <a class="mobile-nav-link" href="#review" data-lang="tr" hidden aria-hidden="true">Geriye bakış</a>
         <a class="mobile-nav-link" href="#review" data-lang="uk" hidden aria-hidden="true">Огляд</a>
+        <a class="mobile-nav-link" href="#review" data-lang="zh" hidden aria-hidden="true">回顾</a>
         <a class="mobile-nav-link" href="#timeline-section" data-lang="de">Chronik</a>
         <a class="mobile-nav-link" href="#timeline-section" data-lang="en" hidden aria-hidden="true">History</a>
         <a class="mobile-nav-link" href="#timeline-section" data-lang="fr" hidden aria-hidden="true">Chronique</a>
@@ -201,6 +220,7 @@
         <a class="mobile-nav-link" href="#timeline-section" data-lang="it" hidden aria-hidden="true">Storia</a>
         <a class="mobile-nav-link" href="#timeline-section" data-lang="tr" hidden aria-hidden="true">Kronoloji</a>
         <a class="mobile-nav-link" href="#timeline-section" data-lang="uk" hidden aria-hidden="true">Хроніка</a>
+        <a class="mobile-nav-link" href="#timeline-section" data-lang="zh" hidden aria-hidden="true">大事记</a>
         <a class="mobile-nav-link" href="partner.html" data-lang="de">Partner</a>
         <a class="mobile-nav-link" href="partner.html" data-lang="en" hidden aria-hidden="true">Partners</a>
         <a class="mobile-nav-link" href="partner.html" data-lang="fr" hidden aria-hidden="true">Partenaires</a>
@@ -208,6 +228,7 @@
         <a class="mobile-nav-link" href="partner.html" data-lang="it" hidden aria-hidden="true">Partner</a>
         <a class="mobile-nav-link" href="partner.html" data-lang="tr" hidden aria-hidden="true">Ortaklar</a>
         <a class="mobile-nav-link" href="partner.html" data-lang="uk" hidden aria-hidden="true">Партнери</a>
+        <a class="mobile-nav-link" href="partner.html" data-lang="zh" hidden aria-hidden="true">合作伙伴</a>
         <a class="mobile-nav-link" href="#contact" data-lang="de">Kontakt</a>
         <a class="mobile-nav-link" href="#contact" data-lang="en" hidden aria-hidden="true">Contact</a>
         <a class="mobile-nav-link" href="#contact" data-lang="fr" hidden aria-hidden="true">Contact</a>
@@ -215,6 +236,7 @@
         <a class="mobile-nav-link" href="#contact" data-lang="it" hidden aria-hidden="true">Contatto</a>
         <a class="mobile-nav-link" href="#contact" data-lang="tr" hidden aria-hidden="true">İletişim</a>
         <a class="mobile-nav-link" href="#contact" data-lang="uk" hidden aria-hidden="true">Контакт</a>
+        <a class="mobile-nav-link" href="#contact" data-lang="zh" hidden aria-hidden="true">联系我们</a>
       </div>
     </header>
     <main id="main-content">
@@ -1359,7 +1381,7 @@
             <ul class="event-program" data-lang="de">
               <li>Die Kinder des Collegium Musicum Iuvenale mit ihrer Dirigentin Astrid Eitschberger werden zusammen mit Schülerinnen und Schülern aus den 3. Klassen der Grundschule Ochsenfurt unter der Leitung von Annette Patrzek und der Sing- und Spielgemeinschaft Ochsenfurt unter der Leitung von Bettina Winkler lebensfrohe Lieder darbieten.</li>
               <li>Diese wechseln sich ab mit barocker Kammermusik des Blockflötenensembles und solistischen Darbietungen von Beate und Friedhelm Hoffmann, Renate Glauth und Astrid Eitschberger.</li>
-              <li>Eine Besonderheit ist in diesem Jahr die Aufführung eines chinesischen Stückes, das Xincheng Miao mit einem traditionellen Saiteninstrument, der Erhu, in einem eigenen Arrangement vorstellen wird.</li>
+              <li>Eine Besonderheit ist in diesem Jahr die Aufführung eines chinesischen Stückes, das Xingcheng Miao mit einem traditionellen Saiteninstrument, der Erhu, in einem eigenen Arrangement vorstellen wird.</li>
             </ul>
             <p class="event-note" data-lang="de">Der Eintritt ist frei. Spenden kommen der Restaurierung der Klosterkirche zu Gute.</p>
             <p class="event-note" data-lang="en" hidden aria-hidden="true">Admission is free. Donations support the restoration of the monastery church.</p>
@@ -1538,6 +1560,68 @@
     <!-- LEGAL-I18N:homepage-news-feed-cards:start -->
     <div class="news-feed-grid">
       <article class="news-feed-card">
+        <a class="news-feed-card-link" href="#review-chinesisches-volkslied-xingcheng-miao-2026">
+          <div class="news-feed-card-media news-feed-card-media--full-image" style="--news-feed-full-image-ratio: 1599 / 899;">
+            <img class="news-feed-card-image news-feed-card-image--backdrop" src="bilder/volkslied_china.jpeg" alt="" aria-hidden="true" loading="lazy" decoding="async">
+            <img class="news-feed-card-image news-feed-card-image--contain" src="bilder/volkslied_china.jpeg" alt="" loading="lazy" decoding="async">
+          </div>
+          <div class="news-feed-card-body">
+            <div class="news-feed-card-meta">
+              <span class="news-feed-card-badge">
+                <span data-lang="de">Probe</span>
+                <span data-lang="en" hidden aria-hidden="true">Rehearsal</span>
+                <span data-lang="fr" hidden aria-hidden="true">Répétition</span>
+                <span data-lang="ln" hidden aria-hidden="true">Repetision</span>
+                <span data-lang="it" hidden aria-hidden="true">Prova</span>
+                <span data-lang="tr" hidden aria-hidden="true">Prova</span>
+                <span data-lang="uk" hidden aria-hidden="true">Репетиція</span>
+                <span data-lang="zh" hidden aria-hidden="true">排练</span>
+              </span>
+              <span class="news-feed-card-date">
+                <span data-lang="de">14. November 2026</span>
+                <span data-lang="en" hidden aria-hidden="true">November 14, 2026</span>
+                <span data-lang="fr" hidden aria-hidden="true">14 novembre 2026</span>
+                <span data-lang="ln" hidden aria-hidden="true">14 novembre 2026</span>
+                <span data-lang="it" hidden aria-hidden="true">14 novembre 2026</span>
+                <span data-lang="tr" hidden aria-hidden="true">14 Kasım 2026</span>
+                <span data-lang="uk" hidden aria-hidden="true">14 листопада 2026</span>
+                <span data-lang="zh" hidden aria-hidden="true">2026年11月14日</span>
+              </span>
+            </div>
+            <h3 class="news-feed-card-title">
+              <span data-lang="de">Ein Hauch von China bei unserer Probe</span>
+              <span data-lang="en" hidden aria-hidden="true">A touch of China at our rehearsal</span>
+              <span data-lang="fr" hidden aria-hidden="true">Une touche de Chine à notre répétition</span>
+              <span data-lang="ln" hidden aria-hidden="true">Mwa China na repetision na biso</span>
+              <span data-lang="it" hidden aria-hidden="true">Un tocco di Cina alla nostra prova</span>
+              <span data-lang="tr" hidden aria-hidden="true">Provamızda Çin esintisi</span>
+              <span data-lang="uk" hidden aria-hidden="true">Подих Китаю на нашій репетиції</span>
+              <span data-lang="zh" hidden aria-hidden="true">排练中的一抹中国风</span>
+            </h3>
+            <p class="news-feed-card-copy">
+              <span data-lang="de">Xingcheng Miao, Chorleiter des Liederkranzes Giebelstadt, studierte mit uns das chinesische Volkslied „Jasminblüte“ (Mo Li Hua) ein – mit Aussprachetraining, vielen Lachern und einem eindrucksvollen Solo.</span>
+              <span data-lang="en" hidden aria-hidden="true">Xingcheng Miao, choir director of the Liederkranz Giebelstadt, taught us the Chinese folk song “Jasmine Flower” (Mo Li Hua) – with pronunciation practice, lots of laughter, and an impressive solo.</span>
+              <span data-lang="fr" hidden aria-hidden="true">Xingcheng Miao, chef de chœur du Liederkranz Giebelstadt, nous a appris la chanson populaire chinoise « Fleur de jasmin » (Mo Li Hua) – avec travail de prononciation, beaucoup de rires et un solo impressionnant.</span>
+              <span data-lang="ln" hidden aria-hidden="true">Xingcheng Miao, mokambi ya koro Liederkranz Giebelstadt, ayekolisaki biso loyembo ya bonkoko ya China « Fololo ya jasmin » (Mo Li Hua) – na mateya ya kolobela, koseka mingi mpe solo ya kokamwa.</span>
+              <span data-lang="it" hidden aria-hidden="true">Xingcheng Miao, direttore del coro Liederkranz Giebelstadt, ci ha insegnato il canto popolare cinese «Fiore di gelsomino» (Mo Li Hua) – tra esercizi di pronuncia, tante risate e un suggestivo assolo.</span>
+              <span data-lang="tr" hidden aria-hidden="true">Liederkranz Giebelstadt'ın koro şefi Xingcheng Miao, bizimle Çin halk şarkısı “Yasemin Çiçeği”ni (Mo Li Hua) çalıştı – telaffuz alıştırmaları, bolca kahkaha ve etkileyici bir soloyla.</span>
+              <span data-lang="uk" hidden aria-hidden="true">Сінчен Мяо, хормейстер хору Liederkranz Giebelstadt, розучив із нами китайську народну пісню «Квітка жасмину» (Mo Li Hua) – з тренуванням вимови, сміхом і вражаючим соло.</span>
+              <span data-lang="zh" hidden aria-hidden="true">吉伯尔施塔特 Liederkranz 合唱团指挥苗星成带我们学唱中国民歌《茉莉花》——发音练习、欢声笑语，还有一段动人的独唱。</span>
+            </p>
+            <span class="news-feed-card-cta">
+              <span data-lang="de">Mehr entdecken</span>
+              <span data-lang="en" hidden aria-hidden="true">Discover more</span>
+              <span data-lang="fr" hidden aria-hidden="true">En savoir plus</span>
+              <span data-lang="ln" hidden aria-hidden="true">Yeba lisusu</span>
+              <span data-lang="it" hidden aria-hidden="true">Scopri di piu</span>
+              <span data-lang="tr" hidden aria-hidden="true">Daha fazlası</span>
+              <span data-lang="uk" hidden aria-hidden="true">Докладніше</span>
+              <span data-lang="zh" hidden aria-hidden="true">了解更多</span>
+            </span>
+          </div>
+        </a>
+      </article>
+      <article class="news-feed-card">
         <a class="news-feed-card-link" href="#review-concello-ensemble-kurswoche-2026">
           <div class="news-feed-card-media news-feed-card-media--full-image" style="--news-feed-full-image-ratio: 1920 / 1080;">
             <img class="news-feed-card-image news-feed-card-image--backdrop" src="bilder/concello_2026_gruppe.jpeg" alt="" aria-hidden="true" loading="lazy" decoding="async">
@@ -1590,6 +1674,7 @@
               <span data-lang="it" hidden aria-hidden="true">Scopri di piu</span>
               <span data-lang="tr" hidden aria-hidden="true">Daha fazlası</span>
               <span data-lang="uk" hidden aria-hidden="true">Докладніше</span>
+              <span data-lang="zh" hidden aria-hidden="true">了解更多</span>
             </span>
           </div>
         </a>
@@ -1647,6 +1732,7 @@
               <span data-lang="it" hidden aria-hidden="true">Scopri di piu</span>
               <span data-lang="tr" hidden aria-hidden="true">Daha fazlası</span>
               <span data-lang="uk" hidden aria-hidden="true">Докладніше</span>
+              <span data-lang="zh" hidden aria-hidden="true">了解更多</span>
             </span>
           </div>
         </a>
@@ -1704,6 +1790,7 @@
               <span data-lang="it" hidden aria-hidden="true">Scopri di piu</span>
               <span data-lang="tr" hidden aria-hidden="true">Daha fazlası</span>
               <span data-lang="uk" hidden aria-hidden="true">Докладніше</span>
+              <span data-lang="zh" hidden aria-hidden="true">了解更多</span>
             </span>
           </div>
         </a>
@@ -1761,6 +1848,7 @@
               <span data-lang="it" hidden aria-hidden="true">Scopri di piu</span>
               <span data-lang="tr" hidden aria-hidden="true">Daha fazlası</span>
               <span data-lang="uk" hidden aria-hidden="true">Докладніше</span>
+              <span data-lang="zh" hidden aria-hidden="true">了解更多</span>
             </span>
           </div>
         </a>
@@ -1817,6 +1905,7 @@
               <span data-lang="it" hidden aria-hidden="true">Scopri di piu</span>
               <span data-lang="tr" hidden aria-hidden="true">Daha fazlası</span>
               <span data-lang="uk" hidden aria-hidden="true">Докладніше</span>
+              <span data-lang="zh" hidden aria-hidden="true">了解更多</span>
             </span>
           </div>
         </a>
@@ -1873,6 +1962,7 @@
               <span data-lang="it" hidden aria-hidden="true">Scopri di piu</span>
               <span data-lang="tr" hidden aria-hidden="true">Daha fazlası</span>
               <span data-lang="uk" hidden aria-hidden="true">Докладніше</span>
+              <span data-lang="zh" hidden aria-hidden="true">了解更多</span>
             </span>
           </div>
         </a>
@@ -1930,6 +2020,7 @@
               <span data-lang="it" hidden aria-hidden="true">Scopri di piu</span>
               <span data-lang="tr" hidden aria-hidden="true">Daha fazlası</span>
               <span data-lang="uk" hidden aria-hidden="true">Докладніше</span>
+              <span data-lang="zh" hidden aria-hidden="true">了解更多</span>
             </span>
           </div>
         </a>
@@ -2020,6 +2111,95 @@
         </aside>
     </div>
 </section>
+    <section class="charity-projects-section review-featured" id="review-chinesisches-volkslied-xingcheng-miao-2026">
+      <div class="charity-projects-container">
+        <div class="charity-flex-row rueckblick-flex masterclass-flex">
+          <div class="charity-flex-left">
+            <h2 class="charity-title charity-title--compact" data-lang="de">Ein Hauch von China bei unserer Probe: Chorleiter Xingcheng Miao zu Gast</h2>
+            <h2 class="charity-title charity-title--compact" data-lang="en" hidden aria-hidden="true">A Touch of China at Our Rehearsal: Choir Director Xingcheng Miao as Our Guest</h2>
+            <h2 class="charity-title charity-title--compact" data-lang="fr" hidden aria-hidden="true">Une touche de Chine à notre répétition : le chef de chœur Xingcheng Miao en invité</h2>
+            <h2 class="charity-title charity-title--compact" data-lang="ln" hidden aria-hidden="true">Mwa China na repetision na biso: Mokambi ya koro Xingcheng Miao azalaki mopaya na biso</h2>
+            <h2 class="charity-title charity-title--compact" data-lang="it" hidden aria-hidden="true">Un tocco di Cina alla nostra prova: ospite il direttore di coro Xingcheng Miao</h2>
+            <h2 class="charity-title charity-title--compact" data-lang="tr" hidden aria-hidden="true">Provamızda Çin esintisi: Koro şefi Xingcheng Miao konuğumuzdu</h2>
+            <h2 class="charity-title charity-title--compact" data-lang="uk" hidden aria-hidden="true">Подих Китаю на нашій репетиції: у гостях хормейстер Сінчен Мяо</h2>
+            <h2 class="charity-title charity-title--compact" data-lang="zh" hidden aria-hidden="true">排练中的一抹中国风：合唱指挥苗星成做客</h2>
+            <div class="charity-meta" data-lang="de">14. November 2026 · Rote Schule Ochsenfurt</div>
+            <div class="charity-meta" data-lang="en" hidden aria-hidden="true">November 14, 2026 · Rote Schule Ochsenfurt</div>
+            <div class="charity-meta" data-lang="fr" hidden aria-hidden="true">14 novembre 2026 · Rote Schule Ochsenfurt</div>
+            <div class="charity-meta" data-lang="ln" hidden aria-hidden="true">14 novembre 2026 · Rote Schule Ochsenfurt</div>
+            <div class="charity-meta" data-lang="it" hidden aria-hidden="true">14 novembre 2026 · Rote Schule Ochsenfurt</div>
+            <div class="charity-meta" data-lang="tr" hidden aria-hidden="true">14 Kasım 2026 · Rote Schule Ochsenfurt</div>
+            <div class="charity-meta" data-lang="uk" hidden aria-hidden="true">14 листопада 2026 · Rote Schule Ochsenfurt</div>
+            <div class="charity-meta" data-lang="zh" hidden aria-hidden="true">2026年11月14日 · 奥克森富特“红色学校”（Rote Schule）</div>
+            <div class="charity-description charity-description--left" data-lang="de">
+              Am 14.11.2026 durften wir einen besonderen Gast begrüßen: Xingcheng Miao, der Chorleiter des Liederkranzes Giebelstadt, kam zu uns, um eine außergewöhnliche Probe zu gestalten: Er brachte das traditionelle chinesische Volkslied „Jasminblüte“ (<em>Mo Li Hua</em>) aus der Provinz Jiangsu mit.<br><br>
+              Ungewöhnlich war schon der Beginn: Statt der Einspielübungen, mit denen wir als Orchester sonst in die Probe starten, machte Xingcheng Miao mit uns Atem- und Einsingübungen – ganz auf das Singen ausgerichtet. Anschließend nahm er sich eine ganze Stunde Zeit, um das Lied mit unserer Gruppe aus Kindern und Erwachsenen intensiv einzustudieren. Vor allem die chinesische Aussprache hatte es in sich: Mit viel Geduld half uns Xingcheng Miao dabei, die ungewohnten Wörter richtig zu betonen, was für einige lustige Momente sorgte. Als krönenden Abschluss trug er das Lied am Ende noch einmal selbst als eindrucksvolles Solo vor.<br><br>
+              Im Anschluss durften sich die Kinder im Bürgerkeller gemeinsam mit Xingcheng zu einer Spielerunde zusammensetzen.<br><br>
+              Wir bedanken uns ganz herzlich bei Xingcheng Miao für diese wunderbare Zusammenarbeit – die gemeinsame Stunde war für uns alle eine großartige musikalische Bereicherung!
+            </div>
+            <div class="charity-description charity-description--left" data-lang="en" lang="en" hidden aria-hidden="true">
+              On November 14, 2026, we had the pleasure of welcoming a special guest: Xingcheng Miao, choir director of the Liederkranz Giebelstadt, came to lead an extraordinary rehearsal: he brought along the traditional Chinese folk song “Jasmine Flower” (<em>Mo Li Hua</em>) from Jiangsu Province.<br><br>
+              Even the start was unusual: instead of the instrumental warm-up exercises we usually begin our rehearsals with as an orchestra, Xingcheng Miao led us through breathing and vocal warm-ups tailored entirely to singing. He then took a whole hour to rehearse the song intensively with our group of children and adults. The Chinese pronunciation in particular was quite a challenge: with great patience, Xingcheng Miao helped us stress the unfamiliar words correctly, which made for some funny moments. As a crowning finale, he performed the song once more himself as an impressive solo.<br><br>
+              Afterwards, the children got together with Xingcheng in the Bürgerkeller for a round of games.<br><br>
+              We warmly thank Xingcheng Miao for this wonderful collaboration – the hour we spent together was a great musical enrichment for all of us!
+            </div>
+            <div class="charity-description charity-description--left" data-lang="fr" lang="fr" hidden aria-hidden="true">
+              Le 14 novembre 2026, nous avons eu le plaisir d'accueillir un invité particulier : Xingcheng Miao, chef de chœur du Liederkranz Giebelstadt, est venu animer une répétition hors du commun : il a apporté la chanson populaire chinoise traditionnelle « Fleur de jasmin » (<em>Mo Li Hua</em>), originaire de la province du Jiangsu.<br><br>
+              Le début lui-même sortait de l'ordinaire : au lieu des exercices d'échauffement instrumental par lesquels nous commençons habituellement nos répétitions en tant qu'orchestre, Xingcheng Miao nous a fait faire des exercices de respiration et d'échauffement vocal, entièrement consacrés au chant. Il a ensuite pris une heure entière pour travailler intensivement la chanson avec notre groupe d'enfants et d'adultes. La prononciation chinoise, surtout, n'était pas simple : avec beaucoup de patience, Xingcheng Miao nous a aidés à accentuer correctement ces mots inhabituels, ce qui a donné lieu à quelques moments drôles. En guise de bouquet final, il a lui-même interprété la chanson dans un solo impressionnant.<br><br>
+              Ensuite, les enfants se sont réunis avec Xingcheng au Bürgerkeller pour une partie de jeux.<br><br>
+              Nous remercions chaleureusement Xingcheng Miao pour cette magnifique collaboration – cette heure passée ensemble a été pour nous tous un formidable enrichissement musical !
+            </div>
+            <div class="charity-description charity-description--left" data-lang="ln" lang="ln" hidden aria-hidden="true">
+              Na mokolo ya 14 novembre 2026, toyambaki mopaya moko ya ntina: Xingcheng Miao, mokambi ya koro Liederkranz Giebelstadt, ayaki epai na biso mpo na kokamba repetision moko ya ndenge mosusu: ayaki na loyembo ya bonkoko ya China « Fololo ya jasmin » (<em>Mo Li Hua</em>) ya etuka ya Jiangsu.<br><br>
+              Ata ebandeli ezalaki ya ndenge mosusu: na esika ya mimekano ya kobeta bisaleli oyo tosalaka mbala na mbala lokola orchestre na ebandeli ya repetision, Xingcheng Miao asalisaki biso mimekano ya kopema mpe ya kobongisa mongongo mpo na koyemba. Sima na yango, azwaki ngonga mobimba mpo na koyekola loyembo yango malamu elongo na etuluku na biso ya bana mpe ya bakolo. Mingi mingi ndenge ya kolobela maloba ya Chinois ezalaki mpasi: na motema molai, Xingcheng Miao asalisaki biso tolobela malamu maloba oyo tomesana te, mpe yango ememaki ba ntango ya koseka. Lokola nsuka ya kitoko, ayembaki ye moko loyembo yango lisusu lokola solo ya kokamwa.<br><br>
+              Sima na yango, bana bafandaki elongo na Xingcheng na Bürgerkeller mpo na kosakana masano.<br><br>
+              Tozali kopesa Xingcheng Miao matondi mingi mpo na mosala oyo ya kitoko tosalaki elongo – ngonga oyo tolekisaki elongo ezalaki mpo na biso nyonso bomengo monene ya miziki!
+            </div>
+            <div class="charity-description charity-description--left" data-lang="it" lang="it" hidden aria-hidden="true">
+              Il 14 novembre 2026 abbiamo avuto il piacere di accogliere un ospite speciale: Xingcheng Miao, direttore del coro Liederkranz Giebelstadt, è venuto a guidare una prova fuori dal comune: ha portato con sé il tradizionale canto popolare cinese «Fiore di gelsomino» (<em>Mo Li Hua</em>) della provincia di Jiangsu.<br><br>
+              Già l'inizio è stato insolito: invece degli esercizi di riscaldamento strumentale con cui di solito iniziamo le prove come orchestra, Xingcheng Miao ci ha guidato in esercizi di respirazione e di riscaldamento vocale, interamente dedicati al canto. Poi si è preso un'ora intera per studiare intensamente il brano con il nostro gruppo di bambini e adulti. Soprattutto la pronuncia cinese è stata una vera sfida: con molta pazienza Xingcheng Miao ci ha aiutato ad accentare correttamente le parole insolite, regalandoci alcuni momenti divertenti. Come coronamento finale, ha interpretato lui stesso il brano in un suggestivo assolo.<br><br>
+              Successivamente i bambini si sono riuniti con Xingcheng nel Bürgerkeller per un momento di giochi insieme.<br><br>
+              Ringraziamo di cuore Xingcheng Miao per questa splendida collaborazione: l'ora trascorsa insieme è stata per tutti noi un grande arricchimento musicale!
+            </div>
+            <div class="charity-description charity-description--left" data-lang="tr" lang="tr" hidden aria-hidden="true">
+              14 Kasım 2026'da özel bir konuğu ağırladık: Liederkranz Giebelstadt'ın koro şefi Xingcheng Miao, bizim için sıra dışı bir prova düzenlemeye geldi ve yanında Jiangsu eyaletinden geleneksel Çin halk şarkısı “Yasemin Çiçeği”ni (<em>Mo Li Hua</em>) getirdi.<br><br>
+              Daha başlangıç bile alışılmışın dışındaydı: Bir orkestra olarak provaya genellikle başladığımız çalgı ısınma alıştırmaları yerine Xingcheng Miao bizimle tamamen şarkı söylemeye yönelik nefes ve ses açma egzersizleri yaptı. Ardından çocuklar ve yetişkinlerden oluşan grubumuzla şarkıyı yoğun bir şekilde çalışmak için koca bir saat ayırdı. Özellikle Çince telaffuz epey zorluydu: Xingcheng Miao, alışık olmadığımız kelimeleri doğru vurgulamamız için bize büyük bir sabırla yardım etti; bu da birkaç komik ana yol açtı. Taçlandırıcı bir final olarak şarkıyı sonunda bir kez de kendisi etkileyici bir solo olarak seslendirdi.<br><br>
+              Ardından çocuklar, Bürgerkeller'de Xingcheng ile birlikte bir oyun turu için bir araya geldi.<br><br>
+              Bu harika iş birliği için Xingcheng Miao'ya yürekten teşekkür ediyoruz – birlikte geçirdiğimiz bu saat hepimiz için büyük bir müzikal zenginlik oldu!
+            </div>
+            <div class="charity-description charity-description--left" data-lang="uk" lang="uk" hidden aria-hidden="true">
+              14 листопада 2026 року ми мали радість вітати особливого гостя: Сінчен Мяо, хормейстер хору Liederkranz Giebelstadt, завітав до нас, щоб провести незвичайну репетицію, і приніс із собою традиційну китайську народну пісню «Квітка жасмину» (<em>Mo Li Hua</em>) з провінції Цзянсу.<br><br>
+              Незвичним був уже сам початок: замість вправ для розігрівання на інструментах, з яких ми як оркестр зазвичай починаємо репетицію, Сінчен Мяо провів із нами дихальні вправи та розспівки, повністю зосереджені на співі. Потім він присвятив цілу годину інтенсивному розучуванню пісні з нашою групою дітей і дорослих. Особливим викликом стала китайська вимова: з великим терпінням Сінчен Мяо допомагав нам правильно наголошувати незвичні слова, що подарувало кілька кумедних моментів. На завершення він ще раз сам виконав пісню вражаючим соло.<br><br>
+              Після цього діти разом із Сінченом зібралися в Бюргеркеллері, щоб пограти в ігри.<br><br>
+              Щиро дякуємо Сінчену Мяо за цю чудову співпрацю – спільна година стала для всіх нас великим музичним збагаченням!
+            </div>
+            <div class="charity-description charity-description--left" data-lang="zh" hidden aria-hidden="true">
+              2026年11月14日，我们迎来了一位特别的客人——吉伯尔施塔特 Liederkranz 合唱团的指挥苗星成。他为我们带来了一堂别开生面的排练课，还带来了江苏传统民歌《茉莉花》。<br><br>
+              这堂课从一开始就与众不同：作为一支乐团，我们平时总是以乐器热身练习开始排练；而这一次，苗星成先带我们做了呼吸和开嗓练习，完全围绕歌唱展开。随后，他用整整一个小时，和我们这支由孩子和大人组成的队伍细细学唱这首歌。最具挑战的当属中文发音：苗星成不厌其烦地帮我们把一个个陌生的字词读准、唱对，其间引出了不少欢乐的时刻。最后，他亲自献唱《茉莉花》，以一段动人的独唱为这次排练画上了圆满的句号。<br><br>
+              排练结束后，孩子们和星成一起在 Bürgerkeller 围坐在一起玩起了游戏。<br><br>
+              衷心感谢苗星成与我们的这次美好合作——这一个小时的共同时光，让我们每个人都在音乐上收获满满！
+            </div>
+          </div>
+          <div class="gruppenbild-container review-media-block review-media-block--top-28 masterclass-flex__media">
+            <img class="masterclass-flex__image" src="bilder/volkslied_china.jpeg" alt="Xingcheng Miao beim Einsingen mit Kindern und Erwachsenen des CMI" loading="lazy" decoding="async" />
+            <figure class="song-title-card">
+              <span class="song-title-card__hanzi" lang="zh-Hans">茉莉花</span>
+              <span class="song-title-card__pinyin" lang="zh-Latn-pinyin">Mò lì huā</span>
+              <figcaption class="song-title-card__translation">
+                <span data-lang="de">Jasminblüte</span>
+                <span data-lang="en" hidden aria-hidden="true">Jasmine Flower</span>
+                <span data-lang="fr" hidden aria-hidden="true">Fleur de jasmin</span>
+                <span data-lang="ln" hidden aria-hidden="true">Fololo ya jasmin</span>
+                <span data-lang="it" hidden aria-hidden="true">Fiore di gelsomino</span>
+                <span data-lang="tr" hidden aria-hidden="true">Yasemin Çiçeği</span>
+                <span data-lang="uk" hidden aria-hidden="true">Квітка жасмину</span>
+                <span data-lang="zh" hidden aria-hidden="true">江苏民歌</span>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
     <section class="charity-projects-section review-featured" id="review-concello-ensemble-kurswoche-2026">
       <div class="charity-projects-container">
         <div class="charity-flex-row rueckblick-flex masterclass-flex">
@@ -3660,12 +3840,12 @@ Da oltre dieci anni, a Ochsenfurt, la rassegna estiva "Musik an der Furt" accomp
     </div>
 </footer>
 </body>
-<script src="scripts/core-runtime.js?v=20260412-theme-toggle-1"></script>
+<script src="scripts/core-runtime.js?v=20261114-zh-lang-1"></script>
 <script src="scripts/event-lightbox.js?v=20260407-js-split-8"></script>
 <script src="scripts/cookie-consent-content.js?v=20260409-cookie-consent-split-1"></script>
 <script src="scripts/cookie-consent.js?v=20260417-cookie-consent-session-loader-1"></script>
 <script src="scripts/site-language-variants.js?v=20260409-site-language-split-1"></script>
-<script src="scripts/site-language-accessibility.js?v=20260817-whatsapp-message-1"></script>
+<script src="scripts/site-language-accessibility.js?v=20261114-zh-lang-1"></script>
 <script src="scripts/site-language.js?v=20260409-site-language-split-1"></script>
 <script src="scripts/navigation-mobile.js?v=20260409-js-split-11"></script>
 <script src="scripts/navigation-wayfinding.js?v=20260409-js-split-10"></script>
@@ -3675,8 +3855,8 @@ Da oltre dieci anni, a Ochsenfurt, la rassegna estiva "Musik an der Furt" accomp
 <script src="scripts/hero-gallery.js?v=20260817-concello-group-1"></script>
 <script src="scripts/hero-gallery-ui.js?v=20260409-js-split-12"></script>
 <script src="scripts/site-effects.js?v=20260407-js-split-8"></script>
-<script src="scripts/review-navigation.js?v=20260817-poster-copy-link-1"></script>
-<script src="scripts/review-archive.js?v=20260409-review-split-1"></script>
+<script src="scripts/review-navigation.js?v=20261114-zh-lang-1"></script>
+<script src="scripts/review-archive.js?v=20261114-zh-lang-1"></script>
 <script src="scripts/review-interactions.js?v=20260409-review-split-1"></script>
 </html>
 

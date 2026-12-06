@@ -62,3 +62,9 @@ scripts/inspect_spd_orig.ps1
 scripts/md_to_pdf.ps1
 scripts/update_ferien.ps1
 process_image.py
+
+# Unterlagen und Videos zum Ueberraschungsvideo - nur lokal
+bilder/CMI_45_*.pdf
+*.mp4
+*.mov
+*.MOV

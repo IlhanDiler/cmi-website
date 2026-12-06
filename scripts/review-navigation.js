@@ -4,7 +4,7 @@ const reviewNavigationStateKey = 'cmiReviewNavigation';
 const reviewReturnOriginEntryType = 'review-return-origin';
 const reviewDetailEntryType = 'review-detail';
 const reviewReturnFallbackSectionId = 'news-feed';
-const reviewLanguageOrder = ['de', 'en', 'fr', 'ln', 'it', 'tr', 'uk'];
+const reviewLanguageOrder = ['de', 'en', 'fr', 'ln', 'it', 'tr', 'uk', 'zh'];
 const reviewReturnUiLabels = {
     de: 'Zurueck zu Aktuellem',
     en: 'Back to latest',
@@ -12,7 +12,8 @@ const reviewReturnUiLabels = {
     ln: 'Zonga na makambo ya sika',
     it: 'Torna alle novita',
     tr: 'Guncel bolume don',
-    uk: 'Назад до актуального'
+    uk: 'Назад до актуального',
+    zh: '返回最新动态'
 };
 const reviewCopyButtonResetDelay = 2200;
 const reviewCopyDefaultUiLabels = {
@@ -22,7 +23,8 @@ const reviewCopyDefaultUiLabels = {
     ln: 'Copier lien',
     it: 'Copia link',
     tr: 'Bağlantıyı kopyala',
-    uk: 'Скопіювати посилання'
+    uk: 'Скопіювати посилання',
+    zh: '复制链接'
 };
 const reviewCopySuccessUiLabels = {
     de: 'Link kopiert',
@@ -31,7 +33,8 @@ const reviewCopySuccessUiLabels = {
     ln: 'Lien ecopyami',
     it: 'Link copiato',
     tr: 'Bağlantı kopyalandı',
-    uk: 'Посилання скопійовано'
+    uk: 'Посилання скопійовано',
+    zh: '链接已复制'
 };
 const reviewCopySuccessStatusUiLabels = {
     de: 'In Zwischenablage kopiert',
@@ -40,7 +43,8 @@ const reviewCopySuccessStatusUiLabels = {
     ln: 'Ecopié na presse-papiers',
     it: 'Copiato negli appunti',
     tr: 'Panoya kopyalandı',
-    uk: 'Скопійовано в буфер обміну'
+    uk: 'Скопійовано в буфер обміну',
+    zh: '已复制到剪贴板'
 };
 const reviewCopyFailedAlertUiLabels = {
     de: 'Kopieren fehlgeschlagen. Bitte Link manuell kopieren.',
@@ -49,7 +53,8 @@ const reviewCopyFailedAlertUiLabels = {
     ln: 'Copier elongi te. Svp copier lien na maboko.',
     it: 'Copia non riuscita. Copia il link manualmente.',
     tr: 'Kopyalama başarısız. Lütfen bağlantıyı elle kopyalayın.',
-    uk: 'Не вдалося скопіювати. Скопіюйте посилання вручну.'
+    uk: 'Не вдалося скопіювати. Скопіюйте посилання вручну.',
+    zh: '复制失败，请手动复制链接。'
 };
 
 function buildReviewLanguageLabelMarkup(labelMap) {

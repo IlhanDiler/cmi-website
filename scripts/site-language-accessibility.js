@@ -5,7 +5,8 @@ const languageButtonLanguageMap = {
     langLn: 'ln',
     langIt: 'it',
     langTr: 'tr',
-    langUk: 'uk'
+    langUk: 'uk',
+    langZh: 'zh'
 };
 
 const instagramExportRevision = '20260410-export-lang-fix-1';
@@ -82,6 +83,16 @@ const navigationUiLabels = {
         openMenu: 'Відкрити меню',
         closeMenu: 'Закрити меню',
         opensInNewWindow: 'відкривається в новому вікні'
+    },
+    zh: {
+        mainNavigation: '主导航',
+        subpageNavigation: '页面导航',
+        legalOverviewNavigation: '主要栏目导航',
+        mobileNavigation: '移动端导航',
+        languageSwitcher: '选择语言',
+        openMenu: '打开菜单',
+        closeMenu: '关闭菜单',
+        opensInNewWindow: '在新窗口中打开'
     }
 };
 
@@ -127,6 +138,12 @@ const eventShareUiLabels = {
         copyLink: 'Скопіювати посилання',
         copyLinkSuccess: 'Посилання скопійовано',
         opensInNewWindow: 'відкривається в новому вікні'
+    },
+    zh: {
+        share: '分享',
+        copyLink: '复制链接',
+        copyLinkSuccess: '链接已复制',
+        opensInNewWindow: '在新窗口中打开'
     }
 };
 

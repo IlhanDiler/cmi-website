@@ -5,7 +5,8 @@ const reviewCardCollapsedUiLabels = {
     ln: 'Tanga lisusu',
     it: 'Leggi di più',
     tr: 'Devamını oku',
-    uk: 'Читати далі'
+    uk: 'Читати далі',
+    zh: '阅读更多'
 };
 
 const reviewCardExpandedUiLabels = {
@@ -15,7 +16,8 @@ const reviewCardExpandedUiLabels = {
     ln: 'Monisa moke',
     it: 'Mostra meno',
     tr: 'Daha az göster',
-    uk: 'Показати менше'
+    uk: 'Показати менше',
+    zh: '收起'
 };
 
 function initReviewArchiveToggle() {
