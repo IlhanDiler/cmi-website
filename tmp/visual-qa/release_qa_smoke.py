@@ -528,7 +528,7 @@ async def check_index_desktop(browser, issues, screenshots, browser_target):
         page,
         ".news-feed-grid .news-feed-card:first-child .news-feed-card-title [data-lang]",
     )
-    if visible_news_feed_featured != "ConCello - String Ensemble Course Week 2026":
+    if visible_news_feed_featured != "A touch of China at our rehearsal":
         add_issue(
             issues,
             "medium",
@@ -537,12 +537,12 @@ async def check_index_desktop(browser, issues, screenshots, browser_target):
         )
 
     visible_news_feed_cards = await page.locator(".news-feed-grid .news-feed-card").count()
-    if visible_news_feed_cards != 7:
+    if visible_news_feed_cards != 8:
         add_issue(
             issues,
             "medium",
             scope_name(browser_target, "index-desktop news-feed"),
-            f"Expected 7 news feed cards, got: {visible_news_feed_cards}",
+            f"Expected 8 news feed cards, got: {visible_news_feed_cards}",
         )
 
     news_feed_link = page.locator(".news-feed-grid .news-feed-card:first-child .news-feed-card-link")
@@ -552,7 +552,7 @@ async def check_index_desktop(browser, issues, screenshots, browser_target):
 
     try:
         await page.wait_for_function(
-            "() => window.location.hash === '#review-concello-ensemble-kurswoche-2026'",
+            "() => window.location.hash === '#review-chinesisches-volkslied-xingcheng-miao-2026'",
             timeout=5000,
         )
     except PlaywrightTimeoutError:
@@ -567,7 +567,7 @@ async def check_index_desktop(browser, issues, screenshots, browser_target):
         await page.wait_for_function(
             """
             () => {
-                const section = document.getElementById('review-concello-ensemble-kurswoche-2026');
+                const section = document.getElementById('review-chinesisches-volkslied-xingcheng-miao-2026');
                 if (!section) {
                     return false;
                 }
@@ -588,7 +588,7 @@ async def check_index_desktop(browser, issues, screenshots, browser_target):
 
     visible_review_back_label = await first_visible_text(
         page,
-        "#review-concello-ensemble-kurswoche-2026 .review-return-link [data-lang]",
+        "#review-chinesisches-volkslied-xingcheng-miao-2026 .review-return-link [data-lang]",
     )
     if visible_review_back_label != "Back to latest":
         add_issue(
